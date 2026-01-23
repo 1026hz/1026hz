@@ -3,8 +3,7 @@
 </div>
 
 ### 🏠 About Me
-- 상명대학교 휴먼지능정보공학전공 졸업예정 - GPA 4.41/4.5 <sub>(23.03 ~ 26.02)</sub>
-- 덕성여자대학교 식품영양학과 졸업 <sub>(18.03 ~ 23.02)</sub>
+- 상명대학교 휴먼지능정보공학전공 졸업예정 - GPA 4.41/4.5 <sub>
 <br/>
 
 ### 🧗🏻‍♀️ Activities 
@@ -34,10 +33,10 @@
 <br/>
 
 ### 📖 Certification
+- TOEIC Speaking - Advanced Low
 - AWS Certified Solutions Architect – Associate (SAA-C03)
 - AWS Certified Cloud Practitioner (CLF-C02)
 - SQLD
-- TOEIC - 875
 <br/>
 
 ### 🔨 Tech Stack
