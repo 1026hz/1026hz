@@ -33,6 +33,7 @@
 <br/>
 
 ### 📖 Certification
+- 정보처리기사
 - TOEIC Speaking - Advanced Low
 - AWS Certified Solutions Architect – Associate (SAA-C03)
 - AWS Certified Cloud Practitioner (CLF-C02)
