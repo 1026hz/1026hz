@@ -1,5 +1,4 @@
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=1026hz&show_icons=true&theme=tokyonight)
-![GitHub Streak](https://streak-stats.demolab.com?user=1026hz&theme=tokyonight)
 
 ### 🏠 About Me
 - 상명대학교 휴먼지능정보공학전공 차석 졸업 - GPA 4.41/4.5 (Overall), 4.47/4.5 (Major) <sub>
